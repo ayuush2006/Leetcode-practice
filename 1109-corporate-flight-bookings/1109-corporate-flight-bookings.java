@@ -21,9 +21,9 @@ class Solution {
             int first = arr[i][0];
             int last = arr[i][1];
             int seat = arr[i][2];
-            ans[first - 1] += seat;
+            ans[first - 1] = ans[first-1 ] + seat;
             if (last < n) {
-                ans[last] -= seat;
+                ans[last -1 +1] = ans[last-1 +1] - seat;
             }
         }
         // Calculate prefix sum
